@@ -274,6 +274,62 @@
                 ]);
             solution.Verify(puzzleName, expectedSolution);
 
+            puzzleName = "Seattle Times how 8 in 4,8";
+            puzzle = new Puzzle(3, 3);
+            puzzle.Solve(
+                [
+                    "  8 94 5 ",
+                    "    5 8 1",
+                    "4  21 9 6",
+                    "3     4  ",
+                    "  1 8 7  ",
+                    "  4     9",
+                    "9 6 25  4",
+                    "5 3 6    ",
+                    " 1 94 6  ",
+                ]);
+            expectedSolution = new Puzzle.Solution(true,
+                [
+                    "168794352",
+                    "297653841",
+                    "435218976",
+                    "329576418",
+                    "651489723",
+                    "784132569",
+                    "543861297",
+                    "586349127",
+                    "812947635",
+                ]);
+            solution.Verify(puzzleName, expectedSolution);
+
+            puzzleName = "Seattle Times 12/13/26? (multiple solutions?)";
+            puzzle = new Puzzle(3, 3);
+            puzzle.Solve(
+                [
+                    "   6    7",
+                    "   15  32",
+                    "  2 8 5  ",
+                    "    13  8",
+                    "5       1",
+                    "8  29    ",
+                    "  3 6 8  ",
+                    "48  79   ",
+                    "6    8   ",
+                ]);
+            expectedSolution = new Puzzle.Solution(true,
+                [
+                    "145632987",
+                    "798154632",
+                    "362987514",
+                    "926713458",
+                    "537846291",
+                    "814295763",
+                    "253461879",
+                    "481579326",
+                    "679328145",
+                ]);
+            solution.Verify(puzzleName, expectedSolution);
+
             return 0;
         }
     }
